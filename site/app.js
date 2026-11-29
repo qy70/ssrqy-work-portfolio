@@ -162,6 +162,40 @@
       </svg>`;
   }
 
+  function renderOrchestratorSvg(lang) {
+    const isEn = lang === 'en';
+    return `
+      <svg viewBox="0 0 920 256" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Multi-Agent Orchestration Hub Decoupled Architecture">
+        <!-- Top Layer: Boss Console -->
+        <rect x="20" y="12" width="880" height="52" rx="10" fill="var(--llm-soft)" stroke="var(--llm)" stroke-width="1.5"/>
+        <text x="40" y="34" fill="var(--llm)" font-size="12" font-weight="700">${isEn ? 'LAYER 1 · BOSS CONVERSATIONAL CONSOLE (ORG SCAFFOLDING)' : '第 1 层 · 老板自然语言总台（按项目全自动搭公司层级）'}</text>
+        <text x="40" y="52" fill="var(--text)" font-size="11.5">${isEn ? 'Plain-language goal -> Auto-scaffolds Project KB + Boss -> Dept Leads (Ops / Content / QA) -> Specialists + Human Review Gates' : '一句大白话建项目工作区 -> 自动编排「老板 → 业务组长（总控 / 运营 / 合规）→ 专项专员」层级与多处真人审核卡点'}</text>
+
+        <line x1="460" y1="64" x2="460" y2="82" stroke="var(--llm)" stroke-width="1.8"/>
+
+        <!-- Middle Layer: Reusable Role SOPs & Self-Evolving Memory -->
+        <rect x="20" y="84" width="560" height="66" rx="10" fill="var(--bg-elev)" stroke="var(--border-strong)" stroke-width="1.4"/>
+        <text x="38" y="106" fill="var(--text)" font-size="12" font-weight="700">${isEn ? 'LAYER 2 · REUSABLE ROLE SOPs ("WHAT") & 4-SLOT ROUTING' : '第 2 层 · 可复用岗位 SOP（「会什么」）与四槽位排兵布阵'}</text>
+        <text x="38" y="125" fill="var(--text-soft)" font-size="11.5">${isEn ? 'Each stage binds: Role Skill × Agent × Exact Model × Reasoning Effort' : '每步独立绑定：岗位员工 (Skill) × 底层 Agent × 具体模型 × 思考强度'}</text>
+        <text x="38" y="141" fill="var(--llm)" font-size="11" font-weight="600">${isEn ? 'Supports mid-run CLI hot-swap fallback + surgical card / gallery human gates' : '支持单步异常备用 CLI 热切换续跑 + 图文局部精修与流媒体审核闸门'}</text>
+
+        <rect x="596" y="84" width="304" height="66" rx="10" fill="var(--tool-soft)" stroke="var(--tool)" stroke-width="1.4"/>
+        <text x="614" y="106" fill="var(--tool)" font-size="12" font-weight="700">${isEn ? 'SELF-EVOLVING MEMORY LOOP' : '自我进化双层记忆闭环'}</text>
+        <text x="614" y="125" fill="var(--text)" font-size="11">${isEn ? 'Extracts Boss edits & preferences on done' : '每次跑完自动提炼老板批示与习惯'}</text>
+        <text x="614" y="141" fill="var(--tool)" font-size="11" font-weight="600">${isEn ? 'Dual-write -> notes.md + workflow_memory/' : '双写回流 notes.md + workflow_memory/'}</text>
+
+        <!-- Hard Decoupling Boundary -->
+        <line x1="20" y1="168" x2="900" y2="168" stroke="var(--tool)" stroke-width="1.4" stroke-dasharray="6 4"/>
+        <rect x="270" y="157" width="380" height="22" rx="11" fill="var(--bg)" stroke="var(--tool-border)" stroke-width="1.2"/>
+        <text x="460" y="172" text-anchor="middle" fill="var(--tool)" font-size="10.8" font-weight="700">${isEn ? 'ROLE "WHAT" ⊥ RUNTIME "HOW" BOUNDARY' : '「岗位会什么」与「工具用什么」硬解耦边界'}</text>
+
+        <!-- Bottom Layer: Hybrid Agent Pool + Sandbox -->
+        <rect x="20" y="188" width="880" height="54" rx="10" fill="var(--tool-soft)" stroke="var(--tool)" stroke-width="1.5"/>
+        <text x="40" y="210" fill="var(--tool)" font-size="12" font-weight="700">${isEn ? 'LAYER 3 · HYBRID AGENT RUNTIME POOL (SUBSCRIPTIONS + ZERO-PLAINTEXT APIs)' : '第 3 层 · 全 Agent 统一调度池（个人订阅额度 + 企业 API Key 混合降本）'}</text>
+        <text x="40" y="229" fill="var(--text)" font-size="11.2">${isEn ? 'Auto-probes Antigravity, Codex, Claude Code, DeepSeek-Harness, WorkBuddy, Kimi, GLM + 6 API env vars | macOS sandbox + 26 unit & 7 CDP QA' : '自动探测 7 大订阅端（Antigravity/Codex/Claude/DSH/WorkBuddy/Kimi/GLM）+ 6 家 0 明文 API 环境变量 | macOS 写入沙箱 + 26+7 回归'}</text>
+      </svg>`;
+  }
+
   function renderWorkbenchSvg(lang) {
     const isEn = lang === 'en';
     return `
@@ -351,7 +385,53 @@
         </div>
       </section>
 
-      <!-- 03 CASE STUDY 2: WORKBENCH -->
+      <!-- 03 CASE STUDY 2: MULTI-AGENT ORCHESTRATION HUB -->
+      <section id="orchestrator" class="section">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">${esc(t.orchestrator.kicker)}</div>
+            <h2 class="sec-title">${esc(t.orchestrator.title)}</h2>
+            <p class="sec-desc">${esc(t.orchestrator.desc)}</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div style="font-size:13px;font-weight:700;color:var(--text);margin-bottom:12px;">
+            ${esc(t.orchestrator.diagramTitle)}
+          </div>
+          <div class="svg-box">
+            <div class="svg-scroll-hint">${state.lang === 'en' ? '← Swipe horizontally to view full diagram →' : '← 左右滑动查看完整架构图 →'}</div>
+            ${renderOrchestratorSvg(state.lang)}
+          </div>
+        </div>
+
+        <div class="tradeoffs-grid">
+          ${t.orchestrator.tradeoffs
+            .map(
+              (card) => `
+            <article class="tradeoff-card">
+              <span class="tradeoff-tag ${card.tagType}">${esc(card.tag)}</span>
+              <h3>${esc(card.title)}</h3>
+              <p>${esc(card.body)}</p>
+            </article>`
+            )
+            .join('')}
+        </div>
+
+        <div class="gallery-grid">
+          ${t.orchestrator.gallery
+            .map(
+              (g) => `
+            <button type="button" class="shot-card" data-shot-src="${esc(g.src)}" data-shot-cap="${esc(g.cap)}">
+              <img src="${esc(g.src)}" alt="${esc(g.cap)}" decoding="async" />
+              <div class="shot-cap">${esc(g.cap)}</div>
+            </button>`
+            )
+            .join('')}
+        </div>
+      </section>
+
+      <!-- 04 CASE STUDY 3: WORKBENCH (COPILOT & LEDGER) -->
       <section id="workbench" class="section">
         <div class="sec-head">
           <div>

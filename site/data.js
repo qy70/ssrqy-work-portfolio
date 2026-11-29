@@ -5,7 +5,8 @@ window.AI_PORTFOLIO_DATA = {
     brandTag: 'AI Systems Portfolio',
     navThesis: 'Philosophy',
     navTa: 'Ta (祂)',
-    navWorkbench: 'Workbench',
+    navOrchestrator: 'Multi-Agent Hub',
+    navWorkbench: 'Copilot & Ledger',
     navHarness: 'Agent & OSS',
     navAdapt: 'Execution',
     backToAi: '← Chat with My AI',
@@ -26,8 +27,8 @@ window.AI_PORTFOLIO_DATA = {
       ctaResume: 'Resume PDF (EN)',
       ctaResumeUrl: '../resume/Qianyu-Resume-EN.pdf',
       metrics: [
-        { val: '3 Shipped Systems', label: 'Mobile PWA, Desktop Electron & Open Source' },
-        { val: '414 Checks', label: '374 Business Regressions + 40 E2E Branch Checks' },
+        { val: '4 Shipped Systems', label: 'Mobile PWA, Multi-Agent OS, Ledger Copilot & OSS' },
+        { val: '447 Checks', label: '374 Ledger + 40 Engine + 26 Hub + 7 Browser QA' },
         { val: '4 Verticals', label: 'Business Ops Abstracted into Structured Workflows' },
         { val: 'EN & ZH', label: 'Bilingual Docs & Daily Technical Collaboration' },
       ],
@@ -119,9 +120,41 @@ window.AI_PORTFOLIO_DATA = {
       ],
     },
 
+    orchestrator: {
+      kicker: '03 · MULTI-AGENT ORCHESTRATION OS',
+      title: 'Multi-Agent Orchestration Hub — Role-Decoupled, Self-Evolving AI Company',
+      desc: 'A local-first orchestration system (Python + Vanilla JS + macOS sandbox) that turns plain-language project goals into structured org hierarchies—strictly separating "what a role knows" from "which agent/model executes it", reusing pipelines across runs with dual memory evolution, and blending personal subscriptions with enterprise APIs.',
+      diagramTitle: 'Three-Layer Decoupled Architecture: Hierarchy & Self-Evolving SOPs vs. Hybrid Agent Pool',
+      tradeoffs: [
+        {
+          tag: 'ROLE / TOOL DECOUPLING',
+          tagType: 'llm',
+          title: 'Why Scaffold Hierarchies & Decouple Roles from Runtimes?',
+          body: 'An embedded console scaffolds project-scoped org charts (Boss -> Leads -> Specialists) and Skills. Each pipeline step binds four independent slots (role x agent x model x reasoning effort), so switching from Codex to Claude or Gemini preserves all business rules—and failed stages hot-swap to backup CLIs without re-running prior steps.',
+        },
+        {
+          tag: 'REUSE & EVOLUTION',
+          tagType: 'tool',
+          title: 'Why Reusable Pipelines + Dual Self-Evolving Memory?',
+          body: 'Once built, an entire team workflow is reusable across tasks with optional human-in-the-loop review gates (surgical card edits & gallery inspection). Completed runs auto-extract boss feedback and dual-write to project KBs (notes.md) and pipeline memory (workflow_memory/), improving precision every run.',
+        },
+        {
+          tag: 'SUBSCRIPTION + API HYBRID',
+          tagType: 'tool',
+          title: 'Why Dispatch Agent Runtimes (Subs + APIs) Inside One Sandbox?',
+          body: 'Unlike API-only workflow tools that bill every step per token, the hub auto-detects 7 local agent runtimes (personal subscriptions) alongside 6 zero-plaintext API env vars—routing heavy synthesis and lightweight checks to suited models inside a macOS write sandbox backed by 26 unit + 7 browser tests.',
+        },
+      ],
+      gallery: [
+        { src: './assets/hub-console.webp', cap: 'CN Desktop UI — Left: module nav · Center: conversational org/pipeline console · Bottom: 4-way model selector' },
+        { src: './assets/hub-agents.webp', cap: 'CN Desktop UI — Auto-probed 7-agent matrix blending personal subscriptions and zero-plaintext API keys' },
+        { src: './assets/hub-review.webp', cap: 'CN Desktop UI — End-to-end execution timeline, 1x auto-rework audit loop & human gallery sign-off' },
+      ],
+    },
+
     workbench: {
-      kicker: '03 · ENTERPRISE TOOL / LLM DECOUPLING',
-      title: 'AI Ops Workbench (v1.5.0) — Human-in-the-Loop & Zero-Hallucination Ledger',
+      kicker: '04 · ENTERPRISE TOOL / LLM DECOUPLING',
+      title: 'Enterprise AI Copilot & Ledger (v1.5.0) — Human-in-the-Loop & Zero-Hallucination',
       desc: 'A production-grade Electron + SQLite (schema v22) + DeepSeek-Harness desktop system engineered for high-stakes commercial operations—demonstrating a strict boundary between code-owned ledgers and read-only AI assistance.',
       repoLabel: 'Ledger Reference Code (GitHub) ↗',
       repoUrl: 'https://github.com/qy70/integer-cent-ledger',
@@ -154,9 +187,9 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     harness: {
-      kicker: '04 · CONTEXT ENGINEERING & MULTI-AGENT ORCHESTRATION',
-      title: 'Agentic Harnesses, Context Governance & Open-Source Tooling',
-      desc: 'Beyond individual shipped apps, I run a multi-runtime AI workflow across Antigravity, Codex, DeepSeek-Harness, Grokbot, and WorkBuddy—standardizing directory retrieval, AGENTS.md governance, and deterministic verification.',
+      kicker: '05 · CONTEXT ENGINEERING & OPEN-SOURCE TOOLING',
+      title: 'Agentic Harnesses, Context Governance & Digital Twin Infra',
+      desc: 'Alongside shipped apps and the Multi-Agent Orchestration Hub, I formalize context governance protocols, open-source agent hosts, and reference verification repos—standardizing directory retrieval and deterministic checks.',
       cards: [
         {
           title: 'Qianyu QQ Agent (Open Source)',
@@ -190,7 +223,7 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     adaptability: {
-      kicker: '05 · CROSS-DOMAIN EXECUTION',
+      kicker: '06 · CROSS-DOMAIN EXECUTION',
       title: 'Why My AI Systems Fit Real Businesses Fast',
       desc: 'Since 2023.07, I have stepped into four distinct industries—learning unit economics fast, formalizing messy frontline habits into 1,517-node XMind blueprints & CRMs, and wiring AI directly into execution.',
       verticals: [
@@ -236,7 +269,8 @@ window.AI_PORTFOLIO_DATA = {
     brandTag: 'AI 系统与工程作品集',
     navThesis: '大模型架构观',
     navTa: '「祂」产品架构',
-    navWorkbench: '工作台解耦',
+    navOrchestrator: '多 Agent 中台',
+    navWorkbench: '私域工作台',
     navHarness: 'Agent 与开源',
     navAdapt: '跨行业落地',
     backToAi: '← 回到主页 AI 对话',
@@ -254,11 +288,11 @@ window.AI_PORTFOLIO_DATA = {
       ctaSecondaryUrl: 'https://ssrqy.cn/ta/app/',
       ctaGithub: 'GitHub 主页',
       ctaGithubUrl: 'https://github.com/qy70',
-      ctaResume: '英文简历 PDF（1页）',
-      ctaResumeUrl: '../resume/Qianyu-Resume-EN.pdf',
+      ctaResume: '中文简历 PDF（1页）',
+      ctaResumeUrl: '../resume/Qianyu-Resume-ZH.pdf',
       metrics: [
-        { val: '3 套真实交付', label: '跨端 AI 应用 / 桌面级协同工作台 / GitHub 开源宿主' },
-        { val: '414 项自动化校验', label: '工作台 374 项业务回归 + 个人引擎 40 项全流程检测' },
+        { val: '4 套真实交付', label: '「祂」双端 / 多 Agent 协同中台 / 私域工作台 / 开源宿主' },
+        { val: '447 项自动化校验', label: '374 业务回归 + 40 引擎 + 26 中台回归 + 7 浏览器验收' },
         { val: '4 类行业抽象', label: '多次从 0 拆解陌生商业链路并沉淀为可执行系统' },
         { val: '中英双语协作', label: '支持英文技术/产品文档读写与日常英文书面协作' },
       ],
@@ -350,8 +384,40 @@ window.AI_PORTFOLIO_DATA = {
       ],
     },
 
+    orchestrator: {
+      kicker: '03 · 多 AGENT 协同编排中台',
+      title: '多 Agent 协同中台（AI 数字员工编排系统）',
+      desc: '自研本地优先的多 Agent 编排系统（Python + Vanilla JS + macOS 沙箱）：按项目全自动搭建「老板 → 组长 → 专员」层级，把「员工会什么（岗位 SOP）」与「用什么工具（底层 Agent/模型）」物理分离，产线可复用并靠双层记忆自我进化，且统一调度个人订阅与官方 API 降低总额度消耗。',
+      diagramTitle: '三层架构拆解：按项目搭组织与自我进化记忆 ↔ 岗位/工具解耦 ↔ 全 Agent 订阅+API 混合工具池',
+      tradeoffs: [
+        {
+          tag: '层级化与人/工具解耦',
+          tagType: 'llm',
+          title: '为什么按项目搭“公司层级”，且把「会什么」和「用什么」分离？',
+          body: '内置自然语言总台按项目自动捏岗位、出 Skill，拆出老板/组长/专员协同结构。流程每一步用「岗位 × Agent × 模型 × 思考强度」四槽位编排，把业务规矩留在岗位层，模型升级时只换工具不改产线；单步异常还能热切换备用 CLI 续跑。',
+        },
+        {
+          tag: '产线复用与自我进化',
+          tagType: 'tool',
+          title: '为什么搭好的产线能直接复用，而且越跑越懂老板？',
+          body: '一套工作流建好即可重复投产，并可在任意节点插入真人审核闸门（支持图文画廊局部精修打回）。每次完结自动提取审校批示与偏好，双写沉淀到项目 notes.md 与专属产线记忆 workflow_memory/，下次开工自动对齐。',
+        },
+        {
+          tag: '订阅 + API 混合省额度',
+          tagType: 'tool',
+          title: '为什么在一个工作台调度所有 Agent 本身，而不是只接 API？',
+          body: '市面上多数工具只能绑定按量计费的 API Key；本中台开机自动探测本机 7 大主力 Agent 订阅额度并兼容 6 家 0 明文 API Key 环境变量，按步骤轻重配最合适的模型显著降本；配 macOS 写入沙箱及 26 项回归 + 7 项浏览器验收。',
+        },
+      ],
+      gallery: [
+        { src: './assets/hub-console.webp', cap: 'AI 工作台总台：用大白话按项目建工作区、捏岗位员工与四维模型调度' },
+        { src: './assets/hub-agents.webp', cap: 'Agent 接入中心：自动探测 7 大主流订阅端与企业 API 环境变量（0 明文）' },
+        { src: './assets/hub-review.webp', cap: '工作实施与智能审核台：返工 ×1 自动闭环、5 图画廊局部精修与自动归库' },
+      ],
+    },
+
     workbench: {
-      kicker: '03 · 企业级工具与大模型解耦工程',
+      kicker: '04 · 企业级工具与大模型解耦工程',
       title: '千羽私域运营工作台（v1.5.0 桌面端架构）',
       desc: '基于 Electron + SQLite (v22) + DeepSeek-Harness 构建的跨行业桌面协同系统，展示我如何划清「确定性代码引擎」与「语义理解 AI 助理」的边界，让 AI 在真实商业流程中安全审计、可迁移复用。',
       repoLabel: '账本算法参考代码 (GitHub) ↗',
@@ -385,9 +451,9 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     harness: {
-      kicker: '04 · 上下文工程与多 Agent 协同编排',
-      title: '把多 AI 协同方法沉淀为可复用的工程基础设施',
-      desc: '除独立交付的应用与桌面工作台外，我日常在 Antigravity、Codex、DeepSeek-Harness、Grokbot 与 WorkBuddy 之间按任务特性编排调度，并将「推理引擎与外部工具解耦」沉淀为开源宿主、上下文治理协议与数字分身架构。',
+      kicker: '05 · 上下文工程与开源基础设施',
+      title: '把协同经验沉淀为可复用的开源工具与治理协议',
+      desc: '在多 Agent 协同中台、桌面业务工作台与「祂」之外，我将目录两阶段检索、BigInt 确定性账本、上下文治理协议与个人数字分身拆解为公开代码仓，让每套架构原则都有可审计的最小实现。',
       cards: [
         {
           title: '千鱼 QQ Agent（GitHub 开源）',
@@ -421,7 +487,7 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     adaptability: {
-      kicker: '05 · 跨行业商业适应力与抽象能力',
+      kicker: '06 · 跨行业商业适应力与抽象能力',
       title: '三年跨越 4 类陌生业务，让我知道 AI 该嵌在哪一层',
       desc: '自 2023.07 起进入游戏、ToB 服装供应链、知识付费及大健康/教育四类完全不同的行业——核心不是卖老式销售话术，而是迅速摸清单位经济模型，将一线复杂规则抽象为 1,517 节点决策导图、CRM 与 AI 工具流。',
       verticals: [
