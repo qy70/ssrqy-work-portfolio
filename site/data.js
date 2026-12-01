@@ -1,41 +1,47 @@
 window.AI_PORTFOLIO_DATA = {
   en: {
-    pageTitle: 'Qianyu · AI Systems & Product Portfolio',
+    pageTitle: 'Qianyu · FDE Portfolio',
     brandName: 'Qianyu',
-    brandTag: 'AI Systems Portfolio',
+    brandTag: 'FDE Portfolio',
+    navFde: 'FDE Case',
     navThesis: 'Philosophy',
     navTa: 'Ta (祂)',
     navOrchestrator: 'Multi-Agent Hub',
     navWorkbench: 'Copilot & Ledger',
     navHarness: 'Agent & OSS',
-    navAdapt: 'Execution',
+    navAdapt: 'Experience',
     backToAi: '← Chat with My AI',
     themeToDark: 'Dark',
     themeToLight: 'Light',
     copiedEmail: 'Email copied: qy20040625@gmail.com',
 
     hero: {
-      eyebrow: 'COMPOUND AI & MULTI-AGENT SYSTEMS ENGINEER · HONG KONG (UTC+8, SGT-ALIGNED)',
-      title: 'I pair stateless reasoning engines with deterministic tools so AI holds up in production.',
-      sub: 'My core architectural principle: every LLM inference turn is stateless—excelling at semantic synthesis and decision routing, while production reliability depends on externalized state layers: progressive context directories, strict ownership isolation, deterministic ledgers, and dynamic tool gating.',
-      ctaPrimary: 'Talk to My Digital Twin',
-      ctaPrimaryUrl: 'https://ssrqy.cn/',
-      ctaSecondary: 'Explore Flagship: Ta (祂)',
-      ctaSecondaryUrl: 'https://ssrqy.cn/ta/app/',
+      eyebrow: 'Qianyu · Forward Deployed Engineer (FDE)',
+      title: 'I build AI tools for the teams I work with.',
+      sub: 'At Xiyao Xinzhi Tech, I built tools for customer follow-up in WeCom, reusable multi-agent workflows, and lead registration across five B2B channel teams.',
+      ctaPrimary: 'Read the FDE case study',
+      ctaPrimaryUrl: '#fde',
+      ctaSecondary: 'Chat with My Digital Twin',
       ctaGithub: 'GitHub',
       ctaGithubUrl: 'https://github.com/qy70',
       ctaResume: 'Resume PDF (EN)',
-      ctaResumeUrl: '../resume/Qianyu-Resume-EN.pdf',
-      metrics: [
-        { val: '4 Shipped Systems', label: 'Mobile PWA, Multi-Agent OS, Ledger Copilot & OSS' },
-        { val: '447 Checks', label: '374 Ledger + 40 Engine + 26 Hub + 7 Browser QA' },
-        { val: '4 Verticals', label: 'Business Ops Abstracted into Structured Workflows' },
-        { val: 'EN & ZH', label: 'Bilingual Docs & Daily Technical Collaboration' },
+      ctaResumeUrl: 'https://ssrqy.cn/resume/Qianyu-FDE-EN.pdf',
+    },
+
+    fde: {
+      kicker: 'FDE CASE STUDY',
+      title: 'Internal AI and workflow delivery',
+      scope: 'Xiyao Xinzhi Tech · FDE · Since December 2025',
+      desc: 'I built two AI tools for the same operations team and a system for registering and routing leads across five B2B channel teams. The case covers what I built and how each tool fits into the team’s work.',
+      deliverables: [
+        { title: 'WeCom operations workbench', desc: 'Supports customer follow-up and draft replies for staff to review and send. Code applies the rules for commissions, tier upgrades, and refund clawbacks.', label: 'See workflow and screenshots', url: '#workbench' },
+        { title: 'Multi-agent orchestration hub', desc: 'Turns recurring tasks into reusable workflows with role-based assignments, human review, and backup tooling when a step fails.', label: 'See workflow and screenshots', url: '#orchestrator' },
+        { title: 'Channel lead registration system', desc: 'Shipped the Baojing Hangtu website and built a CloudBase CRM to record sources, check duplicate registrations, and assign leads to channel teams.', label: 'View the public website', url: 'https://aihangtu.com/' },
       ],
     },
 
     thesis: {
-      kicker: '01 · COMPOUND AI ARCHITECTURE',
+      kicker: 'ARCHITECTURE',
       title: 'Progressive Context Disclosure & Directory-First Two-Pass Retrieval',
       desc: 'Instead of diluting attention by stuffing full history or unranked vector chunks into one bloated prompt, I externalize canonical state locally and expose a compact directory map on pass one.',
       legendLlm: 'Stateless Semantic Reasoning Engine (Intent & Selection)',
@@ -85,7 +91,7 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     ta: {
-      kicker: '02 · FLAGSHIP LIVE PRODUCT',
+      kicker: 'PERSONAL PROJECT',
       title: 'Ta (祂) — Long-Memory AI Creation & Companion App',
       desc: 'An end-to-end production app (Android APK + Web/iOS PWA) I designed and shipped to solve the hardest failure modes of long-horizon AI: amnesia, persona drift, and worldview immersion breaks.',
       links: [
@@ -121,9 +127,9 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     orchestrator: {
-      kicker: '03 · MULTI-AGENT ORCHESTRATION OS',
+      kicker: 'INTERNAL DELIVERY',
       title: 'Multi-Agent Orchestration Hub — Role-Decoupled, Self-Evolving AI Company',
-      desc: 'A local-first orchestration system (Python + Vanilla JS + macOS sandbox) that turns plain-language project goals into structured org hierarchies—strictly separating "what a role knows" from "which agent/model executes it", reusing pipelines across runs with dual memory evolution, and blending personal subscriptions with enterprise APIs.',
+      desc: 'Built for the operations team to reuse recurring multi-step work. It separates role instructions from the agent and model that run each step, so the team can keep the same workflow, route reviews to people, and switch tools when needed.',
       diagramTitle: 'Three-Layer Decoupled Architecture: Hierarchy & Self-Evolving SOPs vs. Hybrid Agent Pool',
       tradeoffs: [
         {
@@ -153,9 +159,9 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     workbench: {
-      kicker: '04 · ENTERPRISE TOOL / LLM DECOUPLING',
+      kicker: 'INTERNAL DELIVERY',
       title: 'Enterprise AI Copilot & Ledger (v1.5.0) — Human-in-the-Loop & Zero-Hallucination',
-      desc: 'A production-grade Electron + SQLite (schema v22) + DeepSeek-Harness desktop system engineered for high-stakes commercial operations—demonstrating a strict boundary between code-owned ledgers and read-only AI assistance.',
+      desc: 'A desktop tool I built for the operations team’s WeCom follow-up, reply drafts, and channel settlements. Staff review and send messages, and code applies the commission and refund rules. The implementation uses Electron, SQLite, and DeepSeek-Harness.',
       repoLabel: 'Ledger Reference Code (GitHub) ↗',
       repoUrl: 'https://github.com/qy70/integer-cent-ledger',
       diagramTitle: 'Hard Architectural Boundary: Deterministic Engine vs. Semantic Assistant',
@@ -187,7 +193,7 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     harness: {
-      kicker: '05 · CONTEXT ENGINEERING & OPEN-SOURCE TOOLING',
+      kicker: 'OPEN SOURCE & PERSONAL PROJECTS',
       title: 'Agentic Harnesses, Context Governance & Digital Twin Infra',
       desc: 'Alongside shipped apps and the Multi-Agent Orchestration Hub, I formalize context governance protocols, open-source agent hosts, and reference verification repos—standardizing directory retrieval and deterministic checks.',
       cards: [
@@ -208,7 +214,7 @@ window.AI_PORTFOLIO_DATA = {
         {
           title: 'Interactive Digital Twin Portal',
           badge: 'SSRQY.CN · VOLCENGINE ARK',
-          body: 'This portfolio’s companion portal at ssrqy.cn runs a 7-module weighted intent router over Node.js SSE streaming, 0-token guardrail filtering, and masked /24 query analytics—turning passive resume reading into interactive Q&A.',
+          body: 'This portfolio’s companion portal at ssrqy.cn runs a 8-module weighted intent router over Node.js SSE streaming, 0-token guardrail filtering, and masked /24 query analytics—turning passive resume reading into interactive Q&A.',
           linkLabel: 'Open Digital Twin Chat →',
           linkUrl: 'https://ssrqy.cn/',
         },
@@ -223,14 +229,14 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     adaptability: {
-      kicker: '06 · CROSS-DOMAIN EXECUTION',
-      title: 'Why My AI Systems Fit Real Businesses Fast',
-      desc: 'Since 2023.07, I have stepped into four distinct industries—learning unit economics fast, formalizing messy frontline habits into 1,517-node XMind blueprints & CRMs, and wiring AI directly into execution.',
+      kicker: 'EXPERIENCE',
+      title: 'From frontline operations to internal AI delivery',
+      desc: 'My operations background across four industries helps me identify where a clearer process, a business rule, or an AI tool can make the work easier.',
       verticals: [
         {
           period: '2025.12 – Present',
-          title: 'Health & Vocational Ed',
-          desc: 'Built organic content-to-B2B inbound pipelines, shipped official site & Serverless BaaS (CloudBase) lead-attribution CRM, and launched partner channel playbooks.',
+          title: 'Xiyao Xinzhi Tech · FDE',
+          desc: 'Built the WeCom workbench and multi-agent hub for the same operations team. Shipped the Baojing Hangtu website and built a CloudBase lead registration CRM.',
         },
         {
           period: '2025.03 – 2025.11',
@@ -254,8 +260,8 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     footer: {
-      title: 'Want to probe any architectural trade-off live?',
-      sub: 'Ask my bilingual digital twin on ssrqy.cn directly—or reach out for AI product, agent engineering, or systems roles. Based in Hong Kong · available immediately · remote, full-time or on-site.',
+      title: 'Talk with me about internal AI delivery',
+      sub: 'Ask my digital twin about an implementation detail, or get in touch about FDE and internal AI engineering roles. Based in Hong Kong (UTC+8). I work in Mandarin and use AI tools for written English collaboration.',
       btnAi: 'Open AI Digital Twin →',
       btnAiUrl: 'https://ssrqy.cn/',
       btnEmail: 'Copy Email (qy20040625@gmail.com)',
@@ -264,42 +270,48 @@ window.AI_PORTFOLIO_DATA = {
   },
 
   zh: {
-    pageTitle: 'Qianyu · 千羽 AI 系统与产品作品集',
+    pageTitle: '千羽 Qianyu · FDE 作品集',
     brandName: '千羽 Qianyu',
-    brandTag: 'AI 系统与工程作品集',
+    brandTag: 'FDE 作品集',
+    navFde: 'FDE 案例',
     navThesis: '大模型架构观',
     navTa: '「祂」产品架构',
     navOrchestrator: '多 Agent 中台',
     navWorkbench: '私域工作台',
     navHarness: 'Agent 与开源',
-    navAdapt: '跨行业落地',
+    navAdapt: '工作经历',
     backToAi: '← 回到主页 AI 对话',
     themeToDark: '暗色',
     themeToLight: '亮色',
     copiedEmail: '已复制邮箱：qy20040625@gmail.com',
 
     hero: {
-      eyebrow: '复合 AI 系统与多 Agent 编排构建者 · 香港 / 新加坡零时差（UTC+8）',
-      title: '以确定性工程约束无状态推理引擎，让 AI 在生产环境稳定交付。',
-      sub: '我的核心架构原则：大模型在单次推理中本质是“无状态语义推理引擎”，擅长意图理解与结构化决策；真正决定系统上限的，是外部的渐进式目录检索、四主语持久化隔离、确定性代码账本与动态工具门控。',
-      ctaPrimary: '和我的主页 AI 分身对话',
-      ctaPrimaryUrl: 'https://ssrqy.cn/',
-      ctaSecondary: '在线试玩「祂」Web 版',
-      ctaSecondaryUrl: 'https://ssrqy.cn/ta/app/',
+      eyebrow: '千羽 · FDE',
+      title: '把一线业务流程做成团队能用的工具',
+      sub: '在曦耀鑫智网络科技，我为运营团队研发企微工作台、多 Agent 协同中台和渠道线索系统。下面是业务问题、我的实现和可查看的交付。',
+      ctaPrimary: '查看 FDE 案例',
+      ctaPrimaryUrl: '#fde',
+      ctaSecondary: '与数字分身对话',
       ctaGithub: 'GitHub 主页',
       ctaGithubUrl: 'https://github.com/qy70',
       ctaResume: '中文简历 PDF（1页）',
-      ctaResumeUrl: '../resume/Qianyu-Resume-ZH.pdf',
-      metrics: [
-        { val: '4 套真实交付', label: '「祂」双端 / 多 Agent 协同中台 / 私域工作台 / 开源宿主' },
-        { val: '447 项自动化校验', label: '374 业务回归 + 40 引擎 + 26 中台回归 + 7 浏览器验收' },
-        { val: '4 类行业抽象', label: '多次从 0 拆解陌生商业链路并沉淀为可执行系统' },
-        { val: '中英双语协作', label: '支持英文技术/产品文档读写与日常英文书面协作' },
+      ctaResumeUrl: 'https://ssrqy.cn/resume/Qianyu-FDE-ZH.pdf',
+    },
+
+    fde: {
+      kicker: 'FDE 交付案例',
+      title: '为运营团队研发与交付内部工具',
+      scope: '曦耀鑫智网络科技 · FDE · 2025.12 至今',
+      desc: '我为同一支运营团队研发了两款 AI 工具，并为 5 支 B2B 渠道团队搭建线索报备与跟进流程。',
+      deliverables: [
+        { title: '企微私域运营工作台', desc: '把客户跟进和 AI 拟稿放到同一个工作台，由同事审核后发送。分佣、达档和退款追回按代码账本规则执行。', label: '查看流程和实机画面', url: '#workbench' },
+        { title: '多 Agent 协同中台', desc: '把重复任务整理成可复用工作流，支持按岗分派、人工审核和失败时切换备用工具。', label: '查看流程和实机画面', url: '#orchestrator' },
+        { title: '渠道线索系统', desc: '上线保京航途官网，并在腾讯云 CloudBase 上搭建线索报备 CRM，统一来源记录、重复报备检查与渠道归属。', label: '查看公开官网', url: 'https://aihangtu.com/' },
       ],
     },
 
     thesis: {
-      kicker: '01 · 复合 AI 核心架构观',
+      kicker: '架构方法',
       title: '渐进式上下文披露 × 目录驱动两阶段检索（Two-Pass Retrieval）',
       desc: '我不靠无脑堆长上下文或盲切向量片段赌运气——核心事实留在本地结构化存储里，第一轮仅向模型披露轻量目录映射，由它按需决策后再经确定性工具调回完整原文。',
       legendLlm: '无状态语义推理引擎（意图理解、路由决策与自然生成）',
@@ -349,7 +361,7 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     ta: {
-      kicker: '02 · 旗舰上线代表作',
+      kicker: '个人项目',
       title: '「祂」— 长记忆 AI 创作与陪伴应用（Android + Web PWA）',
       desc: '由我独立定义系统架构并全链路上线生产的跨端复合 AI 应用。聚焦解决长程对话最棘手的三大工程难题：上下文长度瓶颈与漂移、多人物主语归因错乱，以及工具调用越界导致的跨时代出戏。',
       links: [
@@ -385,9 +397,9 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     orchestrator: {
-      kicker: '03 · 多 AGENT 协同编排中台',
+      kicker: '对内交付',
       title: '多 Agent 协同中台（AI 数字员工编排系统）',
-      desc: '自研本地优先的多 Agent 编排系统（Python + Vanilla JS + macOS 沙箱）：按项目全自动搭建「老板 → 组长 → 专员」层级，把「员工会什么（岗位 SOP）」与「用什么工具（底层 Agent/模型）」物理分离，产线可复用并靠双层记忆自我进化，且统一调度个人订阅与官方 API 降低总额度消耗。',
+      desc: '为运营团队搭建，将重复协作整理成可复用工作流。岗位规则与执行用的 Agent、模型分开配置，支持保留原流程、插入人工审核和切换备用工具。',
       diagramTitle: '三层架构拆解：按项目搭组织与自我进化记忆 ↔ 岗位/工具解耦 ↔ 全 Agent 订阅+API 混合工具池',
       tradeoffs: [
         {
@@ -417,9 +429,9 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     workbench: {
-      kicker: '04 · 企业级工具与大模型解耦工程',
+      kicker: '对内交付',
       title: '千羽私域运营工作台（v1.5.0 桌面端架构）',
-      desc: '基于 Electron + SQLite (v22) + DeepSeek-Harness 构建的跨行业桌面协同系统，展示我如何划清「确定性代码引擎」与「语义理解 AI 助理」的边界，让 AI 在真实商业流程中安全审计、可迁移复用。',
+      desc: '为运营团队研发的桌面工具，支持企微客户跟进、AI 拟稿和渠道结算。对外回复由人工审核后发送，分佣和退款追回按代码账本规则计算。使用 Electron、SQLite 和 DeepSeek-Harness。',
       repoLabel: '账本算法参考代码 (GitHub) ↗',
       repoUrl: 'https://github.com/qy70/integer-cent-ledger',
       diagramTitle: '硬核边界拆解：确定性账本/状态引擎 vs. 只读语义协同层',
@@ -451,7 +463,7 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     harness: {
-      kicker: '05 · 上下文工程与开源基础设施',
+      kicker: '个人项目与开源',
       title: '把协同经验沉淀为可复用的开源工具与治理协议',
       desc: '在多 Agent 协同中台、桌面业务工作台与「祂」之外，我将目录两阶段检索、BigInt 确定性账本、上下文治理协议与个人数字分身拆解为公开代码仓，让每套架构原则都有可审计的最小实现。',
       cards: [
@@ -472,7 +484,7 @@ window.AI_PORTFOLIO_DATA = {
         {
           title: '千羽数字分身主站架构',
           badge: 'SSRQY.CN · 火山方舟流式代理',
-          body: '正在交互的 ssrqy.cn 基于 7 个高密度知识分片做加权意图路由，配合 Node.js 流式透传、前置 0-Token 护栏及 /24 脱敏统计，把静态履历转成随时可追问的产品演示。',
+          body: '正在交互的 ssrqy.cn 基于 8 个知识分片做加权意图路由，配合 Node.js 流式透传、前置 0-Token 护栏及 /24 脱敏统计，把静态履历转成随时可追问的产品演示。',
           linkLabel: '前往主页直接对话 →',
           linkUrl: 'https://ssrqy.cn/',
         },
@@ -487,14 +499,14 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     adaptability: {
-      kicker: '06 · 跨行业商业适应力与抽象能力',
-      title: '三年跨越 4 类陌生业务，让我知道 AI 该嵌在哪一层',
-      desc: '自 2023.07 起进入游戏、ToB 服装供应链、知识付费及大健康/教育四类完全不同的行业——核心不是卖老式销售话术，而是迅速摸清单位经济模型，将一线复杂规则抽象为 1,517 节点决策导图、CRM 与 AI 工具流。',
+      kicker: '工作经历',
+      title: '从一线运营到内部 AI 交付',
+      desc: '我做过游戏社群、服装供应链、知识付费和职业教育业务。实操经历帮助我判断哪些问题需要先理清流程，哪些环节适合用代码规则或 AI 解决。',
       verticals: [
         {
           period: '2025.12 – 至今',
-          title: '大健康与职业教育',
-          desc: '搭建内容到 B2B 渠道获客链路，独立交付官网、CloudBase 线索归因系统与标准化 BD/运营手册。',
+          title: '曦耀鑫智网络科技 · FDE',
+          desc: '为同一支运营团队研发企微工作台和多 Agent 协同中台，上线保京航途官网并搭建 CloudBase 线索报备 CRM。',
         },
         {
           period: '2025.03 – 2025.11',
@@ -518,8 +530,8 @@ window.AI_PORTFOLIO_DATA = {
     },
 
     footer: {
-      title: '想直接就某个架构细节展开追问？',
-      sub: '点击前往 ssrqy.cn 与我的数字分身实时交流，或发邮件至 qy20040625@gmail.com 联系我。现居香港，可随时入职，远程、全职或到岗均可。',
+      title: '聊聊内部 AI 交付',
+      sub: '欢迎就 FDE、内部 AI 研发与业务自动化岗位联系我，也可以问数字分身具体实现。现居香港（UTC+8），中文沟通，英文可借助 AI 工具做书面协作。',
       btnAi: '打开个人 AI 分身对话 →',
       btnAiUrl: 'https://ssrqy.cn/',
       btnEmail: '复制邮箱（qy20040625@gmail.com）',

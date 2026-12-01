@@ -259,77 +259,156 @@
         <h1>${esc(t.hero.title)}</h1>
         <p class="hero-sub">${esc(t.hero.sub)}</p>
         <div class="hero-actions">
-          <a class="btn-primary" href="${esc(aiTargetUrl)}">${esc(t.hero.ctaPrimary)}</a>
-          <a class="btn-secondary" href="${esc(t.hero.ctaSecondaryUrl)}" target="_blank" rel="noopener">${esc(t.hero.ctaSecondary)}</a>
+          <a class="btn-primary" href="${esc(t.hero.ctaPrimaryUrl)}">${esc(t.hero.ctaPrimary)}</a>
+          <a class="btn-secondary" href="${esc(aiTargetUrl)}">${esc(t.hero.ctaSecondary)}</a>
           <a class="btn-secondary" href="${esc(t.hero.ctaGithubUrl)}" target="_blank" rel="noopener">${esc(t.hero.ctaGithub)}</a>
           <a class="btn-secondary" href="${esc(t.hero.ctaResumeUrl)}" target="_blank" rel="noopener">${esc(t.hero.ctaResume)}</a>
         </div>
-        <div class="metrics-grid">
-          ${t.hero.metrics
+      </section>
+
+      <section id="fde" class="section" aria-labelledby="fde-title">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker teal">${esc(t.fde.kicker)}</div>
+            <h2 id="fde-title" class="sec-title">${esc(t.fde.title)}</h2>
+            <p class="vert-period fde-scope">${esc(t.fde.scope)}</p>
+            <p class="sec-desc">${esc(t.fde.desc)}</p>
+          </div>
+        </div>
+        <div class="verticals-grid fde-grid">
+          ${t.fde.deliverables.map((item) => `
+            <article class="vert-card">
+              <h3 class="vert-title">${esc(item.title)}</h3>
+              <p class="vert-desc">${esc(item.desc)}</p>
+              <a class="fde-link" href="${esc(item.url)}">${esc(item.label)} <span aria-hidden="true">↗</span></a>
+            </article>
+          `).join('')}
+        </div>
+      </section>
+
+      <section id="workbench" class="section">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker teal">${esc(t.workbench.kicker)}</div>
+            <h2 class="sec-title">${esc(t.workbench.title)}</h2>
+            <p class="sec-desc">${esc(t.workbench.desc)}</p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn-secondary" href="${esc(t.workbench.repoUrl)}" target="_blank" rel="noopener">${esc(t.workbench.repoLabel)}</a>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div style="font-size:13px;font-weight:700;color:var(--text);margin-bottom:12px;">
+            ${esc(t.workbench.diagramTitle)}
+          </div>
+          <div class="svg-box">
+            <div class="svg-scroll-hint">${state.lang === 'en' ? '← Swipe horizontally to view full diagram →' : '← 左右滑动查看完整架构图 →'}</div>
+            ${renderWorkbenchSvg(state.lang)}
+          </div>
+        </div>
+
+        <div class="tradeoffs-grid">
+          ${t.workbench.tradeoffs
             .map(
-              (m) => `
-            <div class="metric-card">
-              <div class="metric-val">${esc(m.val)}</div>
-              <div class="metric-label">${esc(m.label)}</div>
-            </div>`
+              (card) => `
+            <article class="tradeoff-card">
+              <span class="tradeoff-tag ${card.tagType}">${esc(card.tag)}</span>
+              <h3>${esc(card.title)}</h3>
+              <p>${esc(card.body)}</p>
+            </article>`
+            )
+            .join('')}
+        </div>
+
+        <div class="gallery-grid">
+          ${t.workbench.gallery
+            .map(
+              (g) => `
+            <button type="button" class="shot-card" data-shot-src="${esc(g.src)}" data-shot-cap="${esc(g.cap)}">
+              <img src="${esc(g.src)}" alt="${esc(g.cap)}" decoding="async" />
+              <div class="shot-cap">${esc(g.cap)}</div>
+            </button>`
             )
             .join('')}
         </div>
       </section>
 
-      <!-- 01 THESIS -->
-      <section id="thesis" class="section">
+      <section id="orchestrator" class="section">
         <div class="sec-head">
           <div>
-            <div class="sec-kicker">${esc(t.thesis.kicker)}</div>
-            <h2 class="sec-title">${esc(t.thesis.title)}</h2>
-            <p class="sec-desc">${esc(t.thesis.desc)}</p>
-          </div>
-          <div class="legend-row">
-            <span class="pill-llm">${esc(t.thesis.legendLlm)}</span>
-            <span class="pill-tool">${esc(t.thesis.legendTool)}</span>
+            <div class="sec-kicker">${esc(t.orchestrator.kicker)}</div>
+            <h2 class="sec-title">${esc(t.orchestrator.title)}</h2>
+            <p class="sec-desc">${esc(t.orchestrator.desc)}</p>
           </div>
         </div>
 
         <div class="panel">
-          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;">
-            <div class="tab-bar" role="tablist" style="margin-bottom:0;">
-              ${t.thesis.tabs
-                .map(
-                  (tab) => `
-                <button type="button" role="tab" class="tab-btn ${state.thesisTab === tab.id ? 'active' : ''}" data-thesis-tab="${esc(tab.id)}">
-                  ${esc(tab.label)}
-                </button>`
-                )
-                .join('')}
-            </div>
-            <a class="btn-secondary" href="${esc(t.thesis.repoUrl)}" target="_blank" rel="noopener">${esc(t.thesis.repoLabel)}</a>
+          <div style="font-size:13px;font-weight:700;color:var(--text);margin-bottom:12px;">
+            ${esc(t.orchestrator.diagramTitle)}
           </div>
+          <div class="svg-box">
+            <div class="svg-scroll-hint">${state.lang === 'en' ? '← Swipe horizontally to view full diagram →' : '← 左右滑动查看完整架构图 →'}</div>
+            ${renderOrchestratorSvg(state.lang)}
+          </div>
+        </div>
 
-          <div class="thesis-grid">
-            <div class="svg-box">
-              <div class="svg-scroll-hint">${state.lang === 'en' ? '← Swipe horizontally to view full diagram →' : '← 左右滑动查看完整架构图 →'}</div>
-              ${renderThesisSvg(state.lang, state.thesisTab)}
-              <div style="margin-top:8px;font-size:12px;color:var(--text-soft);text-align:center;">
-                ${esc(curThesis.svgCaption)}
-              </div>
-            </div>
-            <ul class="bullet-list">
-              ${curThesis.bullets
-                .map(
-                  (b) => `
-                <li>
-                  <strong>${esc(b.title)}</strong>
-                  <span>${esc(b.body)}</span>
-                </li>`
-                )
-                .join('')}
-            </ul>
-          </div>
+        <div class="tradeoffs-grid">
+          ${t.orchestrator.tradeoffs
+            .map(
+              (card) => `
+            <article class="tradeoff-card">
+              <span class="tradeoff-tag ${card.tagType}">${esc(card.tag)}</span>
+              <h3>${esc(card.title)}</h3>
+              <p>${esc(card.body)}</p>
+            </article>`
+            )
+            .join('')}
+        </div>
+
+        <div class="gallery-grid">
+          ${t.orchestrator.gallery
+            .map(
+              (g) => `
+            <button type="button" class="shot-card" data-shot-src="${esc(g.src)}" data-shot-cap="${esc(g.cap)}">
+              <img src="${esc(g.src)}" alt="${esc(g.cap)}" decoding="async" />
+              <div class="shot-cap">${esc(g.cap)}</div>
+            </button>`
+            )
+            .join('')}
         </div>
       </section>
 
-      <!-- 02 CASE STUDY 1: TA -->
+      <section id="adaptability" class="section">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker teal">${esc(t.adaptability.kicker)}</div>
+            <h2 class="sec-title">${esc(t.adaptability.title)}</h2>
+            <p class="sec-desc">${esc(t.adaptability.desc)}</p>
+          </div>
+        </div>
+
+        <div class="verticals-grid">
+          ${t.adaptability.verticals
+            .map(
+              (v) => `
+            <article class="vert-card">
+              <div class="vert-period">${esc(v.period)}</div>
+              <div class="vert-title">${esc(v.title)}</div>
+              <p class="vert-desc">${esc(v.desc)}</p>
+            </article>`
+            )
+            .join('')}
+        </div>
+
+        <div class="cn-portfolio-note">
+          <span>${esc(t.adaptability.cnNote)}</span>
+          <a class="btn-secondary" href="${esc(t.adaptability.cnUrl)}" target="_blank" rel="noopener">
+            ${esc(t.adaptability.cnBtn)}
+          </a>
+        </div>
+      </section>
+
       <section id="ta" class="section">
         <div class="sec-head">
           <div>
@@ -385,102 +464,57 @@
         </div>
       </section>
 
-      <!-- 03 CASE STUDY 2: MULTI-AGENT ORCHESTRATION HUB -->
-      <section id="orchestrator" class="section">
+      <section id="thesis" class="section">
         <div class="sec-head">
           <div>
-            <div class="sec-kicker">${esc(t.orchestrator.kicker)}</div>
-            <h2 class="sec-title">${esc(t.orchestrator.title)}</h2>
-            <p class="sec-desc">${esc(t.orchestrator.desc)}</p>
+            <div class="sec-kicker">${esc(t.thesis.kicker)}</div>
+            <h2 class="sec-title">${esc(t.thesis.title)}</h2>
+            <p class="sec-desc">${esc(t.thesis.desc)}</p>
+          </div>
+          <div class="legend-row">
+            <span class="pill-llm">${esc(t.thesis.legendLlm)}</span>
+            <span class="pill-tool">${esc(t.thesis.legendTool)}</span>
           </div>
         </div>
 
         <div class="panel">
-          <div style="font-size:13px;font-weight:700;color:var(--text);margin-bottom:12px;">
-            ${esc(t.orchestrator.diagramTitle)}
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;">
+            <div class="tab-bar" role="tablist" style="margin-bottom:0;">
+              ${t.thesis.tabs
+                .map(
+                  (tab) => `
+                <button type="button" role="tab" class="tab-btn ${state.thesisTab === tab.id ? 'active' : ''}" data-thesis-tab="${esc(tab.id)}">
+                  ${esc(tab.label)}
+                </button>`
+                )
+                .join('')}
+            </div>
+            <a class="btn-secondary" href="${esc(t.thesis.repoUrl)}" target="_blank" rel="noopener">${esc(t.thesis.repoLabel)}</a>
           </div>
-          <div class="svg-box">
-            <div class="svg-scroll-hint">${state.lang === 'en' ? '← Swipe horizontally to view full diagram →' : '← 左右滑动查看完整架构图 →'}</div>
-            ${renderOrchestratorSvg(state.lang)}
+
+          <div class="thesis-grid">
+            <div class="svg-box">
+              <div class="svg-scroll-hint">${state.lang === 'en' ? '← Swipe horizontally to view full diagram →' : '← 左右滑动查看完整架构图 →'}</div>
+              ${renderThesisSvg(state.lang, state.thesisTab)}
+              <div style="margin-top:8px;font-size:12px;color:var(--text-soft);text-align:center;">
+                ${esc(curThesis.svgCaption)}
+              </div>
+            </div>
+            <ul class="bullet-list">
+              ${curThesis.bullets
+                .map(
+                  (b) => `
+                <li>
+                  <strong>${esc(b.title)}</strong>
+                  <span>${esc(b.body)}</span>
+                </li>`
+                )
+                .join('')}
+            </ul>
           </div>
-        </div>
-
-        <div class="tradeoffs-grid">
-          ${t.orchestrator.tradeoffs
-            .map(
-              (card) => `
-            <article class="tradeoff-card">
-              <span class="tradeoff-tag ${card.tagType}">${esc(card.tag)}</span>
-              <h3>${esc(card.title)}</h3>
-              <p>${esc(card.body)}</p>
-            </article>`
-            )
-            .join('')}
-        </div>
-
-        <div class="gallery-grid">
-          ${t.orchestrator.gallery
-            .map(
-              (g) => `
-            <button type="button" class="shot-card" data-shot-src="${esc(g.src)}" data-shot-cap="${esc(g.cap)}">
-              <img src="${esc(g.src)}" alt="${esc(g.cap)}" decoding="async" />
-              <div class="shot-cap">${esc(g.cap)}</div>
-            </button>`
-            )
-            .join('')}
         </div>
       </section>
 
-      <!-- 04 CASE STUDY 3: WORKBENCH (COPILOT & LEDGER) -->
-      <section id="workbench" class="section">
-        <div class="sec-head">
-          <div>
-            <div class="sec-kicker teal">${esc(t.workbench.kicker)}</div>
-            <h2 class="sec-title">${esc(t.workbench.title)}</h2>
-            <p class="sec-desc">${esc(t.workbench.desc)}</p>
-          </div>
-          <div class="hero-actions">
-            <a class="btn-secondary" href="${esc(t.workbench.repoUrl)}" target="_blank" rel="noopener">${esc(t.workbench.repoLabel)}</a>
-          </div>
-        </div>
-
-        <div class="panel">
-          <div style="font-size:13px;font-weight:700;color:var(--text);margin-bottom:12px;">
-            ${esc(t.workbench.diagramTitle)}
-          </div>
-          <div class="svg-box">
-            <div class="svg-scroll-hint">${state.lang === 'en' ? '← Swipe horizontally to view full diagram →' : '← 左右滑动查看完整架构图 →'}</div>
-            ${renderWorkbenchSvg(state.lang)}
-          </div>
-        </div>
-
-        <div class="tradeoffs-grid">
-          ${t.workbench.tradeoffs
-            .map(
-              (card) => `
-            <article class="tradeoff-card">
-              <span class="tradeoff-tag ${card.tagType}">${esc(card.tag)}</span>
-              <h3>${esc(card.title)}</h3>
-              <p>${esc(card.body)}</p>
-            </article>`
-            )
-            .join('')}
-        </div>
-
-        <div class="gallery-grid">
-          ${t.workbench.gallery
-            .map(
-              (g) => `
-            <button type="button" class="shot-card" data-shot-src="${esc(g.src)}" data-shot-cap="${esc(g.cap)}">
-              <img src="${esc(g.src)}" alt="${esc(g.cap)}" decoding="async" />
-              <div class="shot-cap">${esc(g.cap)}</div>
-            </button>`
-            )
-            .join('')}
-        </div>
-      </section>
-
-      <!-- 04 CASE STUDY 3: HARNESS & OSS -->
       <section id="harness" class="section">
         <div class="sec-head">
           <div>
@@ -520,37 +554,6 @@
 
         <div class="hobby-strip">
           <div><strong>${esc(t.harness.hobbyTitle)}</strong> ${esc(t.harness.hobbyBody)}</div>
-        </div>
-      </section>
-
-      <!-- 05 ADAPTABILITY -->
-      <section id="adaptability" class="section">
-        <div class="sec-head">
-          <div>
-            <div class="sec-kicker teal">${esc(t.adaptability.kicker)}</div>
-            <h2 class="sec-title">${esc(t.adaptability.title)}</h2>
-            <p class="sec-desc">${esc(t.adaptability.desc)}</p>
-          </div>
-        </div>
-
-        <div class="verticals-grid">
-          ${t.adaptability.verticals
-            .map(
-              (v) => `
-            <article class="vert-card">
-              <div class="vert-period">${esc(v.period)}</div>
-              <div class="vert-title">${esc(v.title)}</div>
-              <p class="vert-desc">${esc(v.desc)}</p>
-            </article>`
-            )
-            .join('')}
-        </div>
-
-        <div class="cn-portfolio-note">
-          <span>${esc(t.adaptability.cnNote)}</span>
-          <a class="btn-secondary" href="${esc(t.adaptability.cnUrl)}" target="_blank" rel="noopener">
-            ${esc(t.adaptability.cnBtn)}
-          </a>
         </div>
       </section>
 

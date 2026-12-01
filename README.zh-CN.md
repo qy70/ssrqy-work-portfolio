@@ -1,6 +1,6 @@
 # ssrqy-work-portfolio（中文简介）
 
-千羽的**中英双语 AI 系统与产品作品集**静态前端仓库，在线访问地址：**[https://ssrqy.cn/work/](https://ssrqy.cn/work/)**。
+千羽的**中英双语 FDE 作品集**静态前端仓库。代表案例包括为同一运营团队研发的企微工作台、多 Agent 协同中台，以及覆盖 5 支 B2B 渠道团队的 CloudBase 线索报备系统。[查看 FDE 交付案例](https://ssrqy.cn/work/?lang=zh#fde)。
 
 English documentation: [README.md](./README.md)
 
@@ -9,7 +9,7 @@ English documentation: [README.md](./README.md)
 - **零依赖纯静态站**：原生 HTML / CSS / JavaScript，无需构建工具与第三方前端框架。
 - **中英双语切换（i18n）**：`site/data.js` 统一承载 `en` / `zh` 双语数据，支持 URL 参数（`?lang=en|zh`）与 `localStorage` 持久化。
 - **亮 / 暗双主题**：基于 CSS 变量与 `data-theme` 切换，使用语义色区分「无状态推理引擎」与「确定性工具边界」。
-- **原生内嵌 SVG 架构图**：由 `site/app.js` 动态渲染双语矢量架构图（目录驱动两阶段检索、四层外骨骼底座、确定性账本解耦边界）。
+- **原生内嵌 SVG 架构图**：由 `site/app.js` 动态渲染双语矢量架构图（目录驱动两阶段检索、四层记忆架构、多 Agent 编排和账本边界）。
 - **Lightbox 实机截图预览**：支持点击放大查看各项目实机截图与 `Esc` / 遮罩关闭。
 
 ## 本地预览与校验

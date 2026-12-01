@@ -1,19 +1,19 @@
 # ssrqy-work-portfolio
 
-Bilingual (EN / ZH) AI Systems & Product Portfolio — live at **[https://ssrqy.cn/work/](https://ssrqy.cn/work/)**.
+Bilingual portfolio for my work as a Forward Deployed Engineer (FDE) building internal AI tools and business workflows. [View the FDE case study](https://ssrqy.cn/work/?lang=en#fde).
 
 [中文简介 (README.zh-CN.md)](./README.zh-CN.md)
 
 ## Overview
 
-This repository contains the static frontend source for my AI Systems & Product Portfolio, presenting my compound AI engineering thesis, shipped products (**Ta / 祂** long-memory AI app, **AI Ops Workbench v1.5.0**), multi-agent context governance (`AGENTS.md`), and cross-domain execution track record.
+The lead case covers three systems I built for operations: a WeCom workbench with human-reviewed AI drafts and a code-owned commission ledger, a multi-agent hub for recurring work, and a CloudBase lead registration CRM for five B2B channel teams. The site also covers my personal AI app Ta (祂) and open-source projects.
 
 ## Technical Highlights
 
 - **Zero-Dependency Static Site**: Pure HTML5, CSS3, and vanilla ES6+ JavaScript — zero frameworks, zero bundlers, zero runtime npm dependencies.
 - **Bilingual i18n (`EN / 中文`)**: Structured `en` / `zh` content dictionary in `site/data.js` with URL query (`?lang=en|zh`), `localStorage` persistence, and automatic browser-language fallback.
 - **Light / Dark Theme**: CSS custom-property token system (`[data-theme="light" | "dark"]`) with semantic boundary colors distinguishing stateless LLM reasoning from deterministic tooling.
-- **Native Inline SVG Architecture Diagrams**: Dynamic, bilingual SVG diagrams rendered directly in `site/app.js` (Directory-First Two-Pass Retrieval vs. Naive Prompt Stuffing, 4-Layer Exoskeleton Architecture, and Hard Decoupling Boundary).
+- **Native Inline SVG Architecture Diagrams**: Dynamic, bilingual SVG diagrams rendered directly in `site/app.js` (directory-first retrieval, four-layer memory architecture, multi-agent orchestration, and ledger boundaries).
 - **Interactive Lightbox**: Click-to-zoom screenshot gallery with keyboard (`Esc`) and backdrop dismissal.
 
 ## Local Preview & Verification

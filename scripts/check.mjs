@@ -39,8 +39,9 @@ while ((match = refRegex.exec(indexHtml)) !== null) {
   ) {
     continue;
   }
-  htmlLocalRefs.push(ref);
-  checkExists(ref);
+  const [assetPath] = ref.split(/[?#]/, 1);
+  htmlLocalRefs.push(assetPath);
+  checkExists(assetPath);
 }
 
 // 2. Parse site/data.js in a clean VM sandbox and verify gallery assets
@@ -62,7 +63,7 @@ const dataAssetRefs = new Set();
 if (parsedData) {
   for (const lang of ['en', 'zh']) {
     const t = parsedData[lang];
-    for (const sec of ['ta', 'workbench', 'harness']) {
+    for (const sec of ['ta', 'orchestrator', 'workbench', 'harness']) {
       for (const item of t?.[sec]?.gallery || []) {
         if (item?.src) {
           dataAssetRefs.add(item.src);
