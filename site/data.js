@@ -34,9 +34,9 @@ window.AI_PORTFOLIO_DATA = {
       scope: 'Xiyao Xinzhi Tech · FDE · Since December 2025',
       desc: 'I built two AI tools for the same operations team and a system for registering and routing leads across five B2B channel teams. The case covers what I built and how each tool fits into the team’s work.',
       deliverables: [
-        { title: 'WeCom operations workbench', desc: 'Supports customer follow-up and draft replies for staff to review and send. Code applies the rules for commissions, tier upgrades, and refund clawbacks.', label: 'See workflow and screenshots', url: '#workbench' },
-        { title: 'Multi-agent orchestration hub', desc: 'Turns recurring tasks into reusable workflows with role-based assignments, human review, and backup tooling when a step fails.', label: 'See workflow and screenshots', url: '#orchestrator' },
-        { title: 'Channel lead registration system', desc: 'Shipped the Baojing Hangtu website and built a CloudBase CRM to record sources, check duplicate registrations, and assign leads to channel teams.', label: 'View the public website', url: 'https://aihangtu.com/' },
+        { title: 'WeCom operations workbench', desc: 'Built a workbench for the internal operations team, integrating WeCom and a suggested-reply API to support AI drafting and human review before sending. Encoded channel commission, tier-upgrade, and refund-clawback rules in the ledger, and verified them with automated tests.', label: 'See workflow and screenshots', url: '#workbench' },
+        { title: 'Multi-agent orchestration hub', desc: 'Turned the team\'s recurring tasks into reusable workflows, with role-based assignment, human review, and fallback tools when execution fails.', label: 'See workflow and screenshots', url: '#orchestrator' },
+        { title: 'Channel lead registration system', desc: 'Launched the Baojing Hangtu website and built a lead-registration CRM on Tencent CloudBase to unify source tracking, duplicate-registration checks, and channel ownership, supporting follow-up by five B2B channel teams.', label: 'View the public website', url: 'https://aihangtu.com/' },
       ],
     },
 
@@ -236,7 +236,7 @@ window.AI_PORTFOLIO_DATA = {
         {
           period: '2025.12 – Present',
           title: 'Xiyao Xinzhi Tech · FDE',
-          desc: 'Built the WeCom workbench and multi-agent hub for the same operations team. Shipped the Baojing Hangtu website and built a CloudBase lead registration CRM.',
+          desc: 'Built a WeCom private-domain operations workbench for the internal team, integrating WeCom and a suggested-reply API for AI drafting with human review before sending; encoded commission, tier-upgrade, and refund-clawback rules in the ledger and verified them with automated tests. Turned recurring tasks into reusable multi-agent workflows with role-based assignment, human review, and fallback tools when a step fails. Launched the Baojing Hangtu website and built a CloudBase lead-registration CRM to unify source tracking, duplicate checks, and channel ownership for five B2B channel teams.',
         },
         {
           period: '2025.03 – 2025.11',
@@ -304,9 +304,9 @@ window.AI_PORTFOLIO_DATA = {
       scope: '曦耀鑫智网络科技 · FDE · 2025.12 至今',
       desc: '我为同一支运营团队研发了两款 AI 工具，并为 5 支 B2B 渠道团队搭建线索报备与跟进流程。',
       deliverables: [
-        { title: '企微私域运营工作台', desc: '把客户跟进和 AI 拟稿放到同一个工作台，由同事审核后发送。分佣、达档和退款追回按代码账本规则执行。', label: '查看流程和实机画面', url: '#workbench' },
-        { title: '多 Agent 协同中台', desc: '把重复任务整理成可复用工作流，支持按岗分派、人工审核和失败时切换备用工具。', label: '查看流程和实机画面', url: '#orchestrator' },
-        { title: '渠道线索系统', desc: '上线保京航途官网，并在腾讯云 CloudBase 上搭建线索报备 CRM，统一来源记录、重复报备检查与渠道归属。', label: '查看公开官网', url: 'https://aihangtu.com/' },
+        { title: '企微私域运营工作台', desc: '为内部运营团队研发工作台，接入企业微信及推荐回复 API，支持 AI 拟稿、人工审核后发送。将渠道分佣、达档和退款追回写入账本规则，并用自动化测试验证。', label: '查看流程和实机画面', url: '#workbench' },
+        { title: '多 Agent 协同中台', desc: '将团队的重复任务做成可复用工作流，支持按岗位分派、人工审核，以及执行失败时切换备用工具。', label: '查看流程和实机画面', url: '#orchestrator' },
+        { title: '渠道线索系统', desc: '上线保京航途官网，基于腾讯云 CloudBase 搭建线索报备 CRM，统一来源记录、重复报备检查和渠道归属，支持 5 支 B2B 渠道团队跟进线索。', label: '查看公开官网', url: 'https://aihangtu.com/' },
       ],
     },
 
@@ -506,7 +506,7 @@ window.AI_PORTFOLIO_DATA = {
         {
           period: '2025.12 – 至今',
           title: '曦耀鑫智网络科技 · FDE',
-          desc: '为同一支运营团队研发企微工作台和多 Agent 协同中台，上线保京航途官网并搭建 CloudBase 线索报备 CRM。',
+          desc: '为内部运营团队研发企微私域运营工作台，接入企业微信及推荐回复 API，支持 AI 拟稿、人工审核后发送；将渠道分佣、达档和退款追回写入账本规则，并用自动化测试验证。将团队的重复任务做成可复用的多 Agent 协同工作流，支持按岗位分派、人工审核，以及执行失败时切换备用工具。上线保京航途官网，基于腾讯云 CloudBase 搭建线索报备 CRM，统一来源记录、重复报备检查和渠道归属，支持 5 支 B2B 渠道团队跟进线索。',
         },
         {
           period: '2025.03 – 2025.11',
